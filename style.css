@@ -229,3 +229,4 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:60px 8% 30px}
 @media (max-width:1320px){.nav-links{gap:1.3rem}.nav-links a{font-size:.74rem;letter-spacing:.08em}}
 @media (max-width:1180px){.nav-links,.nav-cta,.nav-right .lang-btns{display:none}.hamburger{display:flex}}
 .why-quote cite{display:block;font-family:inherit;font-size:.85rem;color:var(--grey);margin-top:.8rem;font-style:normal}
+.google-review{margin-top:2.2rem}
