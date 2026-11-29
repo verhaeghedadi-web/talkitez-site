@@ -1,0 +1,2 @@
+# Le sous-domaine Netlify renvoie vers le vrai domaine (evite le contenu en double)
+https://iridescent-semifreddo-d823c2.netlify.app/* https://talkitez.com/:splat 301!
