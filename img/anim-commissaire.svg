@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t">
+<title id="t">Commissaire aux comptes vérifiant les comptes d'une copropriété à son bureau</title>
+<style>
+.a-bar{transform-box:fill-box;transform-origin:bottom;animation:aGrow 4s ease-in-out infinite}
+.a-b2{animation-delay:.3s}.a-b3{animation-delay:.6s}.a-b4{animation-delay:.9s}
+@keyframes aGrow{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.a-arm{transform-box:fill-box;transform-origin:0% 50%;animation:aType .5s ease-in-out infinite alternate}
+@keyframes aType{from{transform:rotate(-3deg)}to{transform:rotate(4deg)}}
+.a-head{transform-box:fill-box;transform-origin:50% 100%;animation:aNod 6s ease-in-out infinite}
+@keyframes aNod{0%,40%,100%{transform:rotate(0)}50%,80%{transform:rotate(5deg)}}
+.a-loupe{animation:aScan 6s ease-in-out infinite}
+@keyframes aScan{0%,100%{transform:translate(0,0)}25%{transform:translate(18px,4px)}50%{transform:translate(6px,14px)}75%{transform:translate(20px,18px)}}
+.a-chk{opacity:0;animation:aChk 6s ease-out infinite}
+.a-c2{animation-delay:1s}.a-c3{animation-delay:2s}
+@keyframes aChk{0%,8%{opacity:0;transform:scale(.6)}14%,85%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
+.a-chk{transform-box:fill-box;transform-origin:center}
+.a-steam{animation:aSteam 3s ease-in-out infinite;opacity:0}
+.a-s2{animation-delay:1.5s}
+@keyframes aSteam{0%{opacity:0;transform:translateY(4px)}40%{opacity:.6}100%{opacity:0;transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<rect width="400" height="300" rx="14" fill="#132238"/>
+<circle cx="330" cy="70" r="90" fill="#C8A96E" opacity=".06"/>
+
+<!-- panneau de contrôle -->
+<g transform="translate(272 36)">
+  <rect width="104" height="86" rx="6" fill="#0D1B2A" stroke="#C8A96E" stroke-opacity=".5"/>
+  <text x="10" y="18" font-family="Georgia,serif" font-size="11" fill="#E0C68A">Contrôle</text>
+  <g font-family="Arial,sans-serif" font-size="8" fill="#B8BFCC">
+    <text x="26" y="38">Grand livre</text>
+    <text x="26" y="56">Factures</text>
+    <text x="26" y="74">Fonds de réserve</text>
+  </g>
+  <g fill="none" stroke="#C8A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path class="a-chk" d="M10 34l3 3 6-6"/>
+    <path class="a-chk a-c2" d="M10 52l3 3 6-6"/>
+    <path class="a-chk a-c3" d="M10 70l3 3 6-6"/>
+  </g>
+</g>
+
+<!-- chaise -->
+<rect x="72" y="118" width="62" height="96" rx="10" fill="#1A2C45"/>
+<!-- personne -->
+<g>
+  <path d="M78 214 C78 160 90 140 112 138 C134 140 146 160 146 214Z" fill="#2E4A6B"/>
+  <path d="M104 140 L112 156 L120 140Z" fill="#F5F0E8"/>
+  <rect x="106" y="126" width="12" height="14" rx="4" fill="#B07A52"/>
+  <g class="a-head">
+    <ellipse cx="112" cy="110" rx="18" ry="20" fill="#B07A52"/>
+    <path d="M94 106 C94 86 130 84 130 104 C126 96 114 94 104 98 C100 100 97 104 94 106Z" fill="#1E1A1A"/>
+    <rect x="101" y="108" width="9" height="6" rx="2" fill="none" stroke="#1E1A1A" stroke-width="1.6"/>
+    <rect x="114" y="108" width="9" height="6" rx="2" fill="none" stroke="#1E1A1A" stroke-width="1.6"/>
+    <path d="M110 111h4" stroke="#1E1A1A" stroke-width="1.4"/>
+  </g>
+  <g class="a-arm"><path d="M134 158 C150 172 162 182 186 186" stroke="#2E4A6B" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="188" cy="186" r="6" fill="#B07A52"/></g>
+</g>
+
+<!-- bureau -->
+<rect x="40" y="196" width="330" height="10" rx="3" fill="#C8A96E"/>
+<rect x="56" y="206" width="8" height="64" fill="#8C744A"/>
+<rect x="346" y="206" width="8" height="64" fill="#8C744A"/>
+<rect x="30" y="270" width="340" height="3" rx="1.5" fill="#C8A96E" opacity=".3"/>
+
+<!-- ordinateur -->
+<g transform="translate(176 118)">
+  <rect width="96" height="66" rx="5" fill="#0D1B2A" stroke="#C8A96E" stroke-width="1.5"/>
+  <path d="M10 56 H86" stroke="#C8A96E" stroke-opacity=".4"/>
+  <rect class="a-bar" x="16" y="22" width="12" height="34" fill="#C8A96E" opacity=".9"/>
+  <rect class="a-bar a-b2" x="34" y="14" width="12" height="42" fill="#E0C68A" opacity=".9"/>
+  <rect class="a-bar a-b3" x="52" y="28" width="12" height="28" fill="#C8A96E" opacity=".9"/>
+  <rect class="a-bar a-b4" x="70" y="18" width="12" height="38" fill="#E0C68A" opacity=".9"/>
+  <path d="M-8 78 H104 L96 66 H0Z" fill="#2E4A6B"/>
+</g>
+
+<!-- document + loupe -->
+<g transform="translate(286 150)">
+  <rect width="50" height="44" rx="2" fill="#F5F0E8" transform="rotate(-6)"/>
+  <g stroke="#8A8F98" stroke-width="2" transform="rotate(-6)"><path d="M8 10h32M8 18h26M8 26h32M8 34h18"/></g>
+  <g class="a-loupe"><circle cx="10" cy="8" r="9" fill="#ffffff" fill-opacity=".25" stroke="#0D1B2A" stroke-width="3"/><path d="M17 15 l9 9" stroke="#0D1B2A" stroke-width="4" stroke-linecap="round"/></g>
+</g>
+
+<!-- tasse -->
+<g transform="translate(150 178)">
+  <rect width="16" height="18" rx="3" fill="#F5F0E8"/>
+  <path d="M16 5 h4 a4 4 0 0 1 0 8 h-4" fill="none" stroke="#F5F0E8" stroke-width="2"/>
+  <path class="a-steam" d="M5 -2 q-3 -5 0 -10" stroke="#F5F0E8" stroke-width="1.5" fill="none"/>
+  <path class="a-steam a-s2" d="M11 -2 q-3 -5 0 -10" stroke="#F5F0E8" stroke-width="1.5" fill="none"/>
+</g>
+</svg>
