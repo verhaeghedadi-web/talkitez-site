@@ -185,3 +185,47 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:60px 8% 30px}
 .showcase-title{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;color:var(--navy);padding:0 6px}
 .showcase-link{font-size:.85rem;font-weight:500;color:var(--navy);border-bottom:1px solid var(--gold);align-self:flex-start;margin-left:6px}
 @media (max-width:960px){.showcase{grid-template-columns:1fr}}
+
+/* cartes de service entierement cliquables */
+.service-card .more::before{content:"";position:absolute;inset:0;z-index:1}
+.content h2[id]{scroll-margin-top:100px}
+/* bouton de contact flottant */
+.fab{position:fixed;right:20px;bottom:20px;z-index:150}
+.fab summary{list-style:none;cursor:pointer;background:var(--gold);color:var(--navy);border-radius:30px;padding:13px 20px;font-weight:500;font-size:.9rem;box-shadow:0 8px 24px rgba(0,0,0,.3);display:flex;align-items:center;gap:.5rem;border:1px solid var(--gold)}
+.fab summary::-webkit-details-marker{display:none}
+.fab summary svg{width:18px;height:18px}
+.fab[open] summary{background:var(--navy);color:var(--gold)}
+.fab-menu{position:absolute;right:0;bottom:60px;background:var(--white);border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.28);padding:8px;min-width:240px;display:flex;flex-direction:column}
+.fab-menu a{display:flex;align-items:center;gap:.7rem;padding:11px 14px;border-radius:6px;text-decoration:none;color:var(--navy);font-size:.92rem}
+.fab-menu a:hover{background:#F5F0E8}
+.fab-menu svg{width:20px;height:20px;flex:none}
+@media (max-width:600px){.fab{right:14px;bottom:14px}}
+@media print{.fab{display:none}}
+
+/* page Pourquoi nous choisir */
+.why-grid{margin-top:1.6rem}
+.why-grid .service-card{padding:32px 30px}
+.why-ico svg{width:24px;height:24px}
+.why-ico .w-anim{transform-box:fill-box;transform-origin:center;animation:wPulse 3.6s ease-in-out infinite}
+.why-grid .service-card:nth-child(2) .w-anim{animation-delay:.6s}
+.why-grid .service-card:nth-child(3) .w-anim{animation-delay:1.2s}
+.why-grid .service-card:nth-child(4) .w-anim{animation-delay:1.8s}
+.why-grid .service-card:nth-child(5) .w-anim{animation-delay:2.4s}
+.why-grid .service-card:nth-child(6) .w-anim{animation-delay:3s}
+@keyframes wPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.18);opacity:.75}}
+.why-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:2rem 0}
+.why-stats div{background:var(--navy);color:var(--cream);padding:26px 22px}
+.why-stats strong{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:2.2rem;color:var(--gold);font-weight:500;line-height:1.1}
+.why-stats span{font-size:.85rem;color:rgba(255,255,255,.7)}
+.why-quote{border-left:3px solid var(--gold);padding:6px 0 6px 26px;margin:2.4rem 0;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.45rem;line-height:1.45;color:var(--navy)}
+.why-quote footer{font-family:inherit;font-size:.85rem;color:var(--grey);margin-top:.8rem;font-style:normal}
+.steps{counter-reset:st;list-style:none;margin:1.2rem 0 0!important;padding:0}
+.steps li{counter-increment:st;position:relative;padding:0 0 1.4rem 58px;margin:0}
+.steps li::before{content:counter(st);position:absolute;left:0;top:-2px;width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:600}
+.steps li strong{display:block;color:var(--navy)}
+@media (prefers-reduced-motion:reduce){.why-ico .w-anim{animation:none}}
+/* menu : plus d'entrees, on evite le retour a la ligne */
+.nav-links a,.nav-cta{white-space:nowrap}
+@media (max-width:1320px){.nav-links{gap:1.3rem}.nav-links a{font-size:.74rem;letter-spacing:.08em}}
+@media (max-width:1180px){.nav-links,.nav-cta,.nav-right .lang-btns{display:none}.hamburger{display:flex}}
+.why-quote cite{display:block;font-family:inherit;font-size:.85rem;color:var(--grey);margin-top:.8rem;font-style:normal}

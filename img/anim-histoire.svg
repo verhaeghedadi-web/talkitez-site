@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t">
+<title id="t">Un conteur raconte l'histoire de Talk IT EZ à des personnes assises en demi-cercle autour de lui</title>
+<style>
+.h-arm{transform-box:fill-box;transform-origin:0% 0%;animation:hGest 3.2s ease-in-out infinite}
+@keyframes hGest{0%,100%{transform:rotate(0)}30%{transform:rotate(-22deg)}60%{transform:rotate(-8deg)}}
+.h-arm2{transform-box:fill-box;transform-origin:100% 0%;animation:hGest2 4s ease-in-out infinite}
+@keyframes hGest2{0%,100%{transform:rotate(0)}45%{transform:rotate(14deg)}}
+.h-talk{transform-box:fill-box;transform-origin:50% 100%;animation:hTalk 5s ease-in-out infinite}
+@keyframes hTalk{0%,100%{transform:rotate(0)}25%{transform:rotate(-4deg)}70%{transform:rotate(3deg)}}
+.h-mouth{transform-box:fill-box;transform-origin:center;animation:hMouth .4s ease-in-out infinite alternate}
+@keyframes hMouth{from{transform:scaleY(.4)}to{transform:scaleY(1.2)}}
+.h-nod{transform-box:fill-box;transform-origin:50% 100%;animation:hNod 4s ease-in-out infinite}
+.h-n2{animation-delay:.7s}.h-n3{animation-delay:1.4s}.h-n4{animation-delay:2.1s}.h-n5{animation-delay:2.8s}
+@keyframes hNod{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(6deg)}80%{transform:rotate(0)}}
+.h-ico{opacity:0;animation:hIco 12s ease-in-out infinite}
+.h-i2{animation-delay:3s}.h-i3{animation-delay:6s}.h-i4{animation-delay:9s}
+@keyframes hIco{0%{opacity:0;transform:translateY(4px)}5%,22%{opacity:1;transform:translateY(0)}27%,100%{opacity:0;transform:translateY(-4px)}}
+.h-glow{animation:hGlow 5s ease-in-out infinite}
+@keyframes hGlow{0%,100%{opacity:.06}50%{opacity:.13}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.h-ico{opacity:0}.h-i1{opacity:1}}
+</style>
+<rect width="400" height="300" rx="14" fill="#132238"/>
+<circle class="h-glow" cx="200" cy="140" r="130" fill="#C8A96E" opacity=".08"/>
+<!-- tapis -->
+<ellipse cx="200" cy="232" rx="185" ry="52" fill="#1A2C45"/>
+<ellipse cx="200" cy="232" rx="150" ry="38" fill="none" stroke="#C8A96E" stroke-opacity=".25" stroke-dasharray="4 6"/>
+
+<!-- bulle -->
+<g transform="translate(236 34)">
+  <path d="M0 10 Q0 0 10 0 H86 Q96 0 96 10 V46 Q96 56 86 56 H34 L20 70 L22 56 H10 Q0 56 0 46Z" fill="#F5F0E8"/>
+  <!-- casque de traduction -->
+  <g class="h-ico h-i1" fill="none" stroke="#0D1B2A" stroke-width="3" stroke-linecap="round">
+    <path d="M32 36 V30 a16 16 0 0 1 32 0 V36"/>
+    <rect x="27" y="32" width="9" height="13" rx="3" fill="#C8A96E" stroke="none"/>
+    <rect x="60" y="32" width="9" height="13" rx="3" fill="#C8A96E" stroke="none"/>
+  </g>
+  <!-- PV / document -->
+  <g class="h-ico h-i2">
+    <rect x="34" y="11" width="28" height="36" rx="2" fill="#fff" stroke="#0D1B2A" stroke-width="2"/>
+    <g stroke="#8A8F98" stroke-width="2"><path d="M39 20h18M39 26h14M39 32h18M39 38h10"/></g>
+    <text x="64" y="47" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#8C744A">AG</text>
+  </g>
+  <!-- loupe sur facture -->
+  <g class="h-ico h-i3">
+    <rect x="26" y="13" width="26" height="32" rx="2" fill="#fff" stroke="#0D1B2A" stroke-width="2"/>
+    <text x="30" y="33" font-family="Georgia,serif" font-size="13" fill="#0D1B2A">€</text>
+    <circle cx="56" cy="27" r="10" fill="#fff" fill-opacity=".3" stroke="#0D1B2A" stroke-width="3"/>
+    <path d="M63 34 l8 8" stroke="#0D1B2A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- rapport validé -->
+  <g class="h-ico h-i4">
+    <rect x="30" y="11" width="28" height="36" rx="2" fill="#fff" stroke="#0D1B2A" stroke-width="2"/>
+    <g stroke="#8A8F98" stroke-width="2"><path d="M35 19h18M35 25h12"/></g>
+    <circle cx="58" cy="38" r="11" fill="#C8A96E"/>
+    <path d="M53 38l4 4 7-8" fill="none" stroke="#0D1B2A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</g>
+
+<!-- conteur debout -->
+<g>
+  <path d="M188 214 L190 182 H198 L197 214Z" fill="#1E2B3D"/>
+  <path d="M202 214 L203 182 H211 L212 214Z" fill="#1E2B3D"/>
+  <ellipse cx="193" cy="216" rx="8" ry="3.5" fill="#0D1B2A"/>
+  <ellipse cx="207" cy="216" rx="8" ry="3.5" fill="#0D1B2A"/>
+  <path d="M180 186 C178 140 186 120 200 118 C214 120 222 140 220 186Z" fill="#2E4A6B"/>
+  <path d="M193 120 L200 136 L207 120Z" fill="#F5F0E8"/>
+  <path d="M199 128 L201 128 L202 150 L200 154 L198 150Z" fill="#C8A96E"/>
+  <!-- bras gauche (au repos, léger mouvement) -->
+  <g class="h-arm2"><path d="M184 126 C176 142 174 156 178 170" stroke="#2E4A6B" stroke-width="11" stroke-linecap="round" fill="none"/><circle cx="178" cy="173" r="5.5" fill="#7A4E32"/></g>
+  <!-- bras droit qui raconte -->
+  <g class="h-arm"><path d="M214 126 C226 132 234 124 240 112" stroke="#2E4A6B" stroke-width="11" stroke-linecap="round" fill="none"/><circle cx="242" cy="108" r="6" fill="#7A4E32"/></g>
+  <rect x="195" y="106" width="10" height="13" rx="4" fill="#7A4E32"/>
+  <g class="h-talk">
+    <ellipse cx="200" cy="92" rx="16" ry="18" fill="#7A4E32"/>
+    <path d="M184 88 C184 72 216 70 216 86 C212 80 202 78 194 81 C190 83 186 85 184 88Z" fill="#1E1A1A"/>
+    <rect x="189" y="89" width="9" height="6" rx="2" fill="none" stroke="#1E1A1A" stroke-width="1.6"/>
+    <rect x="202" y="89" width="9" height="6" rx="2" fill="none" stroke="#1E1A1A" stroke-width="1.6"/>
+    <path d="M198 92h4" stroke="#1E1A1A" stroke-width="1.4"/>
+    <path d="M190 100 C194 108 206 108 210 100 C206 103 194 103 190 100Z" fill="#1E1A1A" opacity=".5"/>
+    <ellipse class="h-mouth" cx="200" cy="103" rx="3.5" ry="2" fill="#3A1F14"/>
+  </g>
+</g>
+
+<!-- auditeurs assis en demi-cercle (vus de dos / de profil) -->
+<!-- 1 gauche -->
+<g transform="translate(58 208)">
+  <rect x="-15" y="18" width="30" height="7" rx="2" fill="#8C744A"/>
+  <rect x="-12" y="25" width="4" height="18" fill="#8C744A"/><rect x="8" y="25" width="4" height="18" fill="#8C744A"/>
+  <path d="M-14 20 C-15 -2 -8 -12 0 -12 C8 -12 15 -2 14 20Z" fill="#6B4E71"/>
+  <g transform="rotate(10)"><g class="h-nod"><circle cx="0" cy="-22" r="11" fill="#D9A57B"/><path d="M-11 -24 C-11 -36 11 -36 11 -24 C9 -30 -9 -30 -11 -24Z" fill="#8A5A2B"/></g></g>
+</g>
+<!-- 2 -->
+<g transform="translate(112 244)">
+  <rect x="-15" y="18" width="30" height="7" rx="2" fill="#8C744A"/>
+  <rect x="-12" y="25" width="4" height="14" fill="#8C744A"/><rect x="8" y="25" width="4" height="14" fill="#8C744A"/>
+  <path d="M-14 20 C-15 -2 -8 -12 0 -12 C8 -12 15 -2 14 20Z" fill="#3F6E5E"/>
+  <g transform="rotate(6)"><g class="h-nod h-n2"><circle cx="0" cy="-22" r="11" fill="#5C3A26"/><path d="M-11 -22 C-12 -38 12 -38 11 -22 C8 -32 -8 -32 -11 -22Z" fill="#1E1A1A"/></g></g>
+</g>
+<!-- 3 centre (de dos) -->
+<g transform="translate(200 262)">
+  <rect x="-16" y="18" width="32" height="7" rx="2" fill="#8C744A"/>
+  <path d="M-15 20 C-16 -2 -8 -12 0 -12 C8 -12 16 -2 15 20Z" fill="#A0603A"/>
+  <g class="h-nod h-n3"><circle cx="0" cy="-22" r="11" fill="#E8C39E"/><path d="M-12 -20 C-14 -38 14 -38 12 -20 C12 -12 8 -8 4 -10 C6 -16 -6 -16 -4 -10 C-8 -8 -12 -12 -12 -20Z" fill="#C8A96E"/></g>
+</g>
+<!-- 4 -->
+<g transform="translate(288 244)">
+  <rect x="-15" y="18" width="30" height="7" rx="2" fill="#8C744A"/>
+  <rect x="-12" y="25" width="4" height="14" fill="#8C744A"/><rect x="8" y="25" width="4" height="14" fill="#8C744A"/>
+  <path d="M-14 20 C-15 -2 -8 -12 0 -12 C8 -12 15 -2 14 20Z" fill="#4A5D8A"/>
+  <g transform="rotate(-6)"><g class="h-nod h-n4"><circle cx="0" cy="-22" r="11" fill="#B07A52"/><path d="M-11 -24 C-11 -35 11 -35 11 -24 C8 -29 -8 -29 -11 -24Z" fill="#3A2A1E"/></g></g>
+</g>
+<!-- 5 droite -->
+<g transform="translate(342 208)">
+  <rect x="-15" y="18" width="30" height="7" rx="2" fill="#8C744A"/>
+  <rect x="-12" y="25" width="4" height="18" fill="#8C744A"/><rect x="8" y="25" width="4" height="18" fill="#8C744A"/>
+  <path d="M-14 20 C-15 -2 -8 -12 0 -12 C8 -12 15 -2 14 20Z" fill="#7A3E48"/>
+  <g transform="rotate(-10)"><g class="h-nod h-n5"><circle cx="0" cy="-22" r="11" fill="#E0B48C"/><path d="M-11 -24 C-11 -36 11 -36 11 -24 C9 -30 -9 -30 -11 -24Z" fill="#9A9A9A"/></g></g>
+</g>
+</svg>
