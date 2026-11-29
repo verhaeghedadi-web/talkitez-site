@@ -1,2 +1,3 @@
 # talkitez-site
-Site web talkitez.com (Talk IT EZ)
+
+Site web https://talkitez.com/ (Talk IT EZ). Publié automatiquement par Netlify depuis la branche main.
