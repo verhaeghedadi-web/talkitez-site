@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://talkitez.com/">
 <link rel="alternate" hreflang="fr-BE" href="https://talkitez.com/">
 <link rel="alternate" hreflang="nl-BE" href="https://talkitez.com/nl/">
+<link rel="alternate" hreflang="en" href="https://talkitez.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://talkitez.com/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0D1B2A">
@@ -113,7 +114,7 @@
     <div class="lang-btns">
       <button type="button" class="lang-btn active" lang="fr" aria-pressed="true" onclick="setLang('fr')">FR</button>
       <a class="lang-btn" href="/nl/" hreflang="nl" lang="nl">NL</a>
-      <button type="button" class="lang-btn" lang="en" aria-pressed="false" onclick="setLang('en')">EN</button>
+      <a class="lang-btn" href="/en/" hreflang="en" lang="en">EN</a>
     </div>
     <a href="#contact" class="nav-cta" data-fr="Demander un devis" data-nl="Offerte aanvragen" data-en="Request a quote">Demander un devis</a>
     <button type="button" class="hamburger" onclick="toggleMenu()" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -131,7 +132,7 @@
   <div class="mobile-lang">
     <button type="button" class="lang-btn" lang="fr" aria-pressed="false" onclick="setLang('fr');toggleMenu()">FR</button>
     <a class="lang-btn" href="/nl/" hreflang="nl" lang="nl">NL</a>
-    <button type="button" class="lang-btn" lang="en" aria-pressed="false" onclick="setLang('en');toggleMenu()">EN</button>
+    <a class="lang-btn" href="/en/" hreflang="en" lang="en">EN</a>
   </div>
 </div>
 
@@ -430,7 +431,7 @@
     document.title = TITLES[l];
     document.querySelectorAll('.form-group.has-error').forEach(g => showError(g.querySelector('input,textarea'), g.dataset.err));
   }
-  if (new URLSearchParams(location.search).get('lang') === 'en') setLang('en');
+  if (new URLSearchParams(location.search).get('lang') === 'en') location.replace('/en/');
   const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.08 });
   document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
   function toggleMenu(force) {
