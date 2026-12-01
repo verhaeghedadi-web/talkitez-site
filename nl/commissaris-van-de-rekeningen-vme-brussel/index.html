@@ -209,5 +209,11 @@
     <a href="/#contact" onclick="this.closest('details').open=false"><svg viewBox="0 0 24 24" fill="none" stroke="#8C744A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg><span>Contactformulier</span></a>
   </div>
 </details>
+<script>
+(function(){var m=document.getElementById('mobileMenu'),b=document.querySelector('.hamburger');if(!m||!b)return;
+b.setAttribute('aria-controls','mobileMenu');b.setAttribute('aria-expanded','false');b.type='button';
+new MutationObserver(function(){var o=m.classList.contains('open');b.setAttribute('aria-expanded',o?'true':'false');if(o){var c=m.querySelector('.mobile-menu-close');c&&c.focus()}}).observe(m,{attributes:true,attributeFilter:['class']});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open')){m.classList.remove('open');b.focus()}});})();
+</script>
 </body>
 </html>

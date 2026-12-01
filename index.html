@@ -108,17 +108,17 @@
   </ul>
   <div class="nav-right">
     <div class="lang-btns">
-      <button class="lang-btn active" onclick="setLang('fr')">FR</button>
-      <button class="lang-btn" onclick="setLang('nl')">NL</button>
-      <button class="lang-btn" onclick="setLang('en')">EN</button>
+      <button type="button" class="lang-btn active" lang="fr" aria-pressed="true" onclick="setLang('fr')">FR</button>
+      <button type="button" class="lang-btn" lang="nl" aria-pressed="false" onclick="setLang('nl')">NL</button>
+      <button type="button" class="lang-btn" lang="en" aria-pressed="false" onclick="setLang('en')">EN</button>
     </div>
     <a href="#contact" class="nav-cta" data-fr="Demander un devis" data-nl="Offerte aanvragen" data-en="Request a quote">Demander un devis</a>
-    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button type="button" class="hamburger" onclick="toggleMenu()" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-menu-close" onclick="toggleMenu()" aria-label="Fermer">✕</button>
+  <button type="button" class="mobile-menu-close" onclick="toggleMenu()" aria-label="Fermer">✕</button>
   <a href="#services" onclick="toggleMenu()" data-fr="Services" data-nl="Diensten" data-en="Services">Services</a>
   <a href="#about" onclick="toggleMenu()" data-fr="À propos" data-nl="Over ons" data-en="About">À propos</a>
   <a href="/notre-histoire/" data-fr="Notre histoire" data-nl="Ons verhaal" data-en="Our story">Notre histoire</a>
@@ -126,9 +126,9 @@
   <a href="#faq" onclick="toggleMenu()" data-fr="Questions" data-nl="Vragen" data-en="FAQ">Questions</a>
   <a href="#contact" onclick="toggleMenu()" data-fr="Contact" data-nl="Contact" data-en="Contact">Contact</a>
   <div class="mobile-lang">
-    <button class="lang-btn" onclick="setLang('fr');toggleMenu()">FR</button>
-    <button class="lang-btn" onclick="setLang('nl');toggleMenu()">NL</button>
-    <button class="lang-btn" onclick="setLang('en');toggleMenu()">EN</button>
+    <button type="button" class="lang-btn" lang="fr" aria-pressed="false" onclick="setLang('fr');toggleMenu()">FR</button>
+    <button type="button" class="lang-btn" lang="nl" aria-pressed="false" onclick="setLang('nl');toggleMenu()">NL</button>
+    <button type="button" class="lang-btn" lang="en" aria-pressed="false" onclick="setLang('en');toggleMenu()">EN</button>
   </div>
 </div>
 
@@ -340,17 +340,18 @@
     </div>
     <div class="contact-form reveal">
       <h3 data-fr="Envoyer un message" data-nl="Stuur een bericht" data-en="Send a message">Envoyer un message</h3>
-      <div id="formSuccess" class="form-success"><span data-fr="Message envoyé. Nous vous répondons au plus vite." data-nl="Bericht verzonden. Wij antwoorden u zo snel mogelijk." data-en="Message sent. We will get back to you shortly.">Message envoyé. Nous vous répondons au plus vite.</span></div>
-      <div id="formFields">
+      <div id="formSuccess" class="form-success" role="status" tabindex="-1"><span data-fr="Message envoyé. Nous vous répondons au plus vite." data-nl="Bericht verzonden. Wij antwoorden u zo snel mogelijk." data-en="Message sent. We will get back to you shortly.">Message envoyé. Nous vous répondons au plus vite.</span></div>
+      <form id="formFields" novalidate>
+        <p class="form-alert" id="formAlert" role="alert"></p>
         <div class="form-row">
-          <div class="form-group"><label for="fname" data-fr="Prénom *" data-nl="Voornaam *" data-en="First name *">Prénom *</label><input type="text" id="fname" autocomplete="given-name"></div>
-          <div class="form-group"><label for="lname" data-fr="Nom" data-nl="Naam" data-en="Last name">Nom</label><input type="text" id="lname" autocomplete="family-name"></div>
+          <div class="form-group"><label for="fname" data-fr="Prénom *" data-nl="Voornaam *" data-en="First name *">Prénom *</label><input type="text" id="fname" name="fname" autocomplete="given-name" required aria-describedby="fname-err"><span class="field-error" id="fname-err"></span></div>
+          <div class="form-group"><label for="lname" data-fr="Nom" data-nl="Naam" data-en="Last name">Nom</label><input type="text" id="lname" name="lname" autocomplete="family-name"></div>
         </div>
-        <div class="form-group"><label for="email" data-fr="E-mail *" data-nl="E-mail *" data-en="Email *">E-mail *</label><input type="email" id="email" autocomplete="email"></div>
-        <div class="form-group"><label for="phone" data-fr="Téléphone" data-nl="Telefoon" data-en="Phone">Téléphone</label><input type="tel" id="phone" autocomplete="tel"></div>
+        <div class="form-group"><label for="email" data-fr="E-mail *" data-nl="E-mail *" data-en="Email *">E-mail *</label><input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-err"><span class="field-error" id="email-err"></span></div>
+        <div class="form-group"><label for="phone" data-fr="Téléphone" data-nl="Telefoon" data-en="Phone">Téléphone</label><input type="tel" id="phone" name="phone" autocomplete="tel"></div>
         <div class="form-group">
           <label for="service" data-fr="Service concerné" data-nl="Betrokken dienst" data-en="Service">Service concerné</label>
-          <select id="service">
+          <select id="service" name="service">
             <option value="" data-fr="Choisir" data-nl="Kiezen" data-en="Choose">Choisir</option>
             <option value="cac" data-fr="Commissaire aux comptes (ACP/VME)" data-nl="Commissaris van de rekeningen (VME)" data-en="Statutory audit (ACP/VME)">Commissaire aux comptes (ACP/VME)</option>
             <option value="compta" data-fr="Comptabilité de syndic" data-nl="Syndicusboekhouding" data-en="Property manager accounting">Comptabilité de syndic</option>
@@ -361,9 +362,9 @@
             <option value="other" data-fr="Autre demande" data-nl="Andere aanvraag" data-en="Other request">Autre demande</option>
           </select>
         </div>
-        <div class="form-group"><label for="message" data-fr="Message *" data-nl="Bericht *" data-en="Message *">Message *</label><textarea id="message" data-fr="Par exemple : ACP de 24 lots à Ixelles, exercice clôturé au 31/12, AG prévue en mars." data-nl="Bijvoorbeeld: VME met 24 kavels in Elsene, boekjaar afgesloten op 31/12, AV gepland in maart." data-en="For example: 24-unit co-ownership in Ixelles, year ending 31/12, general meeting in March." placeholder="Par exemple : ACP de 24 lots à Ixelles, exercice clôturé au 31/12, AG prévue en mars."></textarea></div>
-        <button class="btn-primary form-submit" onclick="submitForm()"><span data-fr="Envoyer le message" data-nl="Bericht verzenden" data-en="Send message">Envoyer le message</span></button>
-      </div>
+        <div class="form-group"><label for="message" data-fr="Message *" data-nl="Bericht *" data-en="Message *">Message *</label><textarea id="message" name="message" required rows="5" aria-describedby="message-err" data-fr="Par exemple : ACP de 24 lots à Ixelles, exercice clôturé au 31/12, AG prévue en mars." data-nl="Bijvoorbeeld: VME met 24 kavels in Elsene, boekjaar afgesloten op 31/12, AV gepland in maart." data-en="For example: 24-unit co-ownership in Ixelles, year ending 31/12, general meeting in March." placeholder="Par exemple : ACP de 24 lots à Ixelles, exercice clôturé au 31/12, AG prévue en mars."></textarea><span class="field-error" id="message-err"></span></div>
+        <button type="submit" class="btn-primary form-submit"><span data-fr="Envoyer le message" data-nl="Bericht verzenden" data-en="Send message">Envoyer le message</span></button>
+      </form>
     </div>
   </div>
 </section>
@@ -403,9 +404,18 @@
 
 <script>
   let lang = 'fr';
+  const TITLES = {
+    fr: "Talk IT EZ | Services pour copropriétés et syndics à Bruxelles",
+    nl: "Talk IT EZ | Diensten voor VME's en syndici in Brussel",
+    en: "Talk IT EZ | Services for co-ownerships and managing agents in Brussels"
+  };
   function setLang(l) {
     lang = l;
-    document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.textContent.trim() === l.toUpperCase()));
+    document.querySelectorAll('.lang-btn').forEach(b => {
+      const on = b.textContent.trim() === l.toUpperCase();
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
     document.querySelectorAll('[data-fr]').forEach(el => {
       const val = el.getAttribute('data-' + l);
       if (!val) return;
@@ -413,20 +423,63 @@
       else if (el.tagName === 'OPTION') el.textContent = val;
       else el.innerHTML = val;
     });
-    document.documentElement.lang = l;
+    document.documentElement.lang = l === 'fr' ? 'fr-BE' : l === 'nl' ? 'nl-BE' : 'en';
+    document.title = TITLES[l];
+    document.querySelectorAll('.form-group.has-error').forEach(g => showError(g.querySelector('input,textarea'), g.dataset.err));
   }
   const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.08 });
   document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-  function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
+  function toggleMenu(force) {
+    const m = document.getElementById('mobileMenu');
+    const open = typeof force === 'boolean' ? force : !m.classList.contains('open');
+    m.classList.toggle('open', open);
+    document.querySelector('.hamburger').setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) m.querySelector('.mobile-menu-close').focus();
+    else if (document.activeElement && m.contains(document.activeElement)) document.querySelector('.hamburger').focus();
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.getElementById('mobileMenu').classList.contains('open')) toggleMenu(false); });
   const T = {
-    req: { fr: "Merci de remplir le prénom, l'e-mail et le message.", nl: "Vul voornaam, e-mail en bericht in.", en: "Please fill in first name, email and message." },
+    fname: { fr: "Indiquez votre prénom.", nl: "Vul uw voornaam in.", en: "Enter your first name." },
+    emailEmpty: { fr: "Indiquez votre adresse e-mail.", nl: "Vul uw e-mailadres in.", en: "Enter your email address." },
+    emailBad: { fr: "Cette adresse e-mail n'est pas valide. Exemple : nom@domaine.be", nl: "Dit e-mailadres is niet geldig. Voorbeeld: naam@domein.be", en: "This email address is not valid. Example: name@domain.com" },
+    message: { fr: "Décrivez votre demande en quelques mots.", nl: "Beschrijf uw vraag in een paar woorden.", en: "Describe your request in a few words." },
     sending: { fr: "Envoi en cours...", nl: "Verzenden...", en: "Sending..." },
     err: { fr: "L'envoi a échoué. Réessayez ou appelez le 0484 518 755.", nl: "Verzenden mislukt. Probeer opnieuw of bel 0484 518 755.", en: "Sending failed. Try again or call 0484 518 755." }
   };
-  async function submitForm() {
+  function showError(field, key) {
+    const g = field.closest('.form-group');
+    g.classList.add('has-error'); g.dataset.err = key;
+    field.setAttribute('aria-invalid', 'true');
+    document.getElementById(field.id + '-err').textContent = T[key][lang];
+  }
+  function clearError(field) {
+    const g = field.closest('.form-group');
+    g.classList.remove('has-error'); delete g.dataset.err;
+    field.removeAttribute('aria-invalid');
+    document.getElementById(field.id + '-err').textContent = '';
+  }
+  function checkField(field) {
+    const val = field.value.trim();
+    if (field.id === 'fname' && !val) return 'fname';
+    if (field.id === 'email' && !val) return 'emailEmpty';
+    if (field.id === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)) return 'emailBad';
+    if (field.id === 'message' && !val) return 'message';
+    return null;
+  }
+  const form = document.getElementById('formFields');
+  form.querySelectorAll('[required]').forEach(f => {
+    f.addEventListener('blur', () => { if (f.value.trim()) { const k = checkField(f); k ? showError(f, k) : clearError(f); } });
+    f.addEventListener('input', () => { if (f.getAttribute('aria-invalid') && !checkField(f)) clearError(f); });
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const alertBox = document.getElementById('formAlert');
+    alertBox.textContent = ''; alertBox.classList.remove('show');
+    let first = null;
+    form.querySelectorAll('[required]').forEach(f => { const k = checkField(f); if (k) { showError(f, k); first = first || f; } else clearError(f); });
+    if (first) { first.focus(); return; }
     const v = id => document.getElementById(id).value.trim();
-    if (!v('fname') || !v('email') || !v('message')) { alert(T.req[lang]); return; }
-    const btn = document.querySelector('.form-submit');
+    const btn = form.querySelector('.form-submit');
     const label = btn.innerHTML;
     btn.disabled = true; btn.textContent = T.sending[lang];
     try {
@@ -436,12 +489,14 @@
         body: JSON.stringify({ name: v('fname') + ' ' + v('lname'), email: v('email'), phone: v('phone'), service: v('service'), message: v('message'), page: location.pathname })
       });
       if (!res.ok) throw new Error();
-      document.getElementById('formFields').style.display = 'none';
-      document.getElementById('formSuccess').style.display = 'block';
-    } catch (e) {
-      btn.disabled = false; btn.innerHTML = label; alert(T.err[lang]);
+      form.style.display = 'none';
+      const ok = document.getElementById('formSuccess');
+      ok.style.display = 'block'; ok.focus();
+    } catch (err) {
+      btn.disabled = false; btn.innerHTML = label;
+      alertBox.textContent = T.err[lang]; alertBox.classList.add('show');
     }
-  }
+  });
   window.addEventListener('scroll', () => { document.getElementById('navbar').style.boxShadow = window.scrollY > 20 ? '0 4px 30px rgba(0,0,0,.35)' : 'none'; });
 </script>
 <details class="fab">
