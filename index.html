@@ -6,6 +6,9 @@
 <title>Talk IT EZ | Services pour copropriétés et syndics à Bruxelles</title>
 <meta name="description" content="Talk IT EZ accompagne les copropriétés et les syndics à Bruxelles : commissaire aux comptes ACP/VME, comptabilité de syndic, soutien administratif et traductions FR/NL/EN. Devis gratuit.">
 <link rel="canonical" href="https://talkitez.com/">
+<link rel="alternate" hreflang="fr-BE" href="https://talkitez.com/">
+<link rel="alternate" hreflang="nl-BE" href="https://talkitez.com/nl/">
+<link rel="alternate" hreflang="x-default" href="https://talkitez.com/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0D1B2A">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -109,7 +112,7 @@
   <div class="nav-right">
     <div class="lang-btns">
       <button type="button" class="lang-btn active" lang="fr" aria-pressed="true" onclick="setLang('fr')">FR</button>
-      <button type="button" class="lang-btn" lang="nl" aria-pressed="false" onclick="setLang('nl')">NL</button>
+      <a class="lang-btn" href="/nl/" hreflang="nl" lang="nl">NL</a>
       <button type="button" class="lang-btn" lang="en" aria-pressed="false" onclick="setLang('en')">EN</button>
     </div>
     <a href="#contact" class="nav-cta" data-fr="Demander un devis" data-nl="Offerte aanvragen" data-en="Request a quote">Demander un devis</a>
@@ -127,7 +130,7 @@
   <a href="#contact" onclick="toggleMenu()" data-fr="Contact" data-nl="Contact" data-en="Contact">Contact</a>
   <div class="mobile-lang">
     <button type="button" class="lang-btn" lang="fr" aria-pressed="false" onclick="setLang('fr');toggleMenu()">FR</button>
-    <button type="button" class="lang-btn" lang="nl" aria-pressed="false" onclick="setLang('nl');toggleMenu()">NL</button>
+    <a class="lang-btn" href="/nl/" hreflang="nl" lang="nl">NL</a>
     <button type="button" class="lang-btn" lang="en" aria-pressed="false" onclick="setLang('en');toggleMenu()">EN</button>
   </div>
 </div>
@@ -228,7 +231,7 @@
 <div class="strip">
   <div class="strip-inner">
     <div><strong>3</strong><span data-fr="langues de travail" data-nl="werktalen" data-en="working languages">langues de travail</span></div>
-    <div><strong>10 j</strong><span data-fr="ouvrables pour un rapport annuel" data-nl="werkdagen voor een jaarverslag" data-en="working days for an annual report">ouvrables pour un rapport annuel</span></div>
+    <div><strong>5 j</strong><span data-fr="ouvrables pour un rapport annuel" data-nl="werkdagen voor een jaarverslag" data-en="working days for an annual report">ouvrables pour un rapport annuel</span></div>
     <div><strong>ACP</strong><span data-fr="spécialiste de la copropriété belge" data-nl="specialist Belgische mede-eigendom" data-en="Belgian co-ownership specialist">spécialiste de la copropriété belge</span></div>
     <div><strong>BXL</strong><span data-fr="basé à Jette, Bruxelles" data-nl="gevestigd in Jette, Brussel" data-en="based in Jette, Brussels">basé à Jette, Bruxelles</span></div>
   </div>
@@ -411,7 +414,7 @@
   };
   function setLang(l) {
     lang = l;
-    document.querySelectorAll('.lang-btn').forEach(b => {
+    document.querySelectorAll('button.lang-btn').forEach(b => {
       const on = b.textContent.trim() === l.toUpperCase();
       b.classList.toggle('active', on);
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -427,6 +430,7 @@
     document.title = TITLES[l];
     document.querySelectorAll('.form-group.has-error').forEach(g => showError(g.querySelector('input,textarea'), g.dataset.err));
   }
+  if (new URLSearchParams(location.search).get('lang') === 'en') setLang('en');
   const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.08 });
   document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
   function toggleMenu(force) {
