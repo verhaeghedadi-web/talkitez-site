@@ -36,6 +36,13 @@ Le prix dépend du nombre de lots et du nombre d'exercices à contrôler. Il est
 
 Talk IT EZ ne contrôle jamais les comptes d'une copropriété dont il tient lui-même la comptabilité.
 
+## Ressources
+
+- [Demander un devis](https://talkitez.com/demande-de-devis/) (NL : [Offerte aanvragen](https://talkitez.com/nl/offerte-aanvragen/)) : formulaire détaillé avec pièces jointes.
+- [Ressources et modèles](https://talkitez.com/ressources/) : exemple de rapport de commissaire (fictif), liste des pièces à fournir, modèle de point à l'ordre du jour pour désigner un commissaire externe. NL : [Hulpmiddelen](https://talkitez.com/nl/hulpmiddelen/).
+- [Guide : changement de syndic](https://talkitez.com/guides/changement-de-syndic/) et [guide : commissaire interne ou externe](https://talkitez.com/guides/commissaire-interne-ou-externe/).
+- [Confidentialité et mentions légales](https://talkitez.com/confidentialite/)
+
 ## Pages utiles
 
 - [Accueil (FR)](https://talkitez.com/)

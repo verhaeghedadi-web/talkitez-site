@@ -264,3 +264,23 @@ a.showcase-link:hover{color:var(--gold-ink)}
 .film{margin:1rem 0 1.6rem}
 .film video{border:1px solid var(--line);border-radius:8px}
 video.hero-anim{border-radius:10px}
+
+/* devis, ressources, confidentialite */
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.devis-form{margin:1.6rem 0 2rem}
+.devis-set{border:1px solid var(--line);border-radius:4px;padding:18px 18px 4px;margin:0 0 1rem;background:var(--white)}
+.devis-set legend{padding:0 8px;font-size:.78rem;font-weight:500;color:var(--gold-ink);letter-spacing:.04em}
+.devis-form input[type=file]{padding:9px 10px;margin-bottom:8px;background:var(--white)}
+.field-hint{display:block;font-size:.82rem;color:var(--grey);margin-top:2px}
+.field-hint.field-warn{color:var(--error);font-weight:500}
+.form-legal{font-size:.82rem;color:var(--grey);margin:.4rem 0 1rem}
+.form-legal a{color:var(--gold-ink)}
+.doc-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1.4rem 0 1rem}
+.doc-card{display:flex;flex-direction:column;gap:.45rem;border:1px solid var(--line);border-radius:4px;padding:20px;text-decoration:none;color:var(--ink);background:var(--white)}
+.doc-card:hover{border-color:var(--gold)}
+.doc-card span:last-child{font-size:.88rem;color:var(--grey)}
+.doc-type{align-self:flex-start;font-size:.68rem;letter-spacing:.12em;background:var(--navy);color:var(--gold);padding:3px 8px;border-radius:2px}
+.model-box{border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--white);padding:16px 20px;margin:.8rem 0 1.2rem;border-radius:3px}
+.model-box p{margin-bottom:.6rem}
+.small-note{font-size:.84rem;color:var(--grey)}
+.footer-bottom a{color:inherit}
