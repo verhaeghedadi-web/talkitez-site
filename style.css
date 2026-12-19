@@ -284,3 +284,45 @@ video.hero-anim{border-radius:10px}
 .model-box p{margin-bottom:.6rem}
 .small-note{font-size:.84rem;color:var(--grey)}
 .footer-bottom a{color:inherit}
+
+/* ===== Bleu vif et jeu de lumière (déc. 2026) ===== */
+:root{--blue:#2D5D8C;--blue-light:#8DB8E3}
+/* Bleu sur fond clair : titres en italique, étiquettes, liens, icônes */
+h2 em,h1 em{color:var(--blue)}
+.tag{color:var(--blue)}
+.tag::before{background:var(--blue)}
+.more,.showcase-link,.testimonial figcaption a{border-bottom-color:var(--blue)}
+.more:hover,a.showcase-link:hover{color:var(--blue)}
+.service-icon{color:var(--blue);border-color:rgba(45,93,140,.3)}
+.service-icon svg{stroke:var(--blue)}
+.service-card::after{background:var(--blue)}
+.showcase-item:hover,.related a:hover,.doc-card:hover{border-color:var(--blue)}
+.faq summary::after{color:var(--blue)}
+.contact-detail-icon{color:var(--blue)}
+.testimonial{border-left-color:var(--blue)}
+.testimonial::before{color:var(--blue)}
+.content a:not([class]){color:var(--blue)}
+.badge::before{background:var(--blue)}
+.why-quote,.model-box{border-left-color:var(--blue)}
+/* Bleu clair sur fond marine (l'or reste pour le logo, le titre et les boutons) */
+.eyebrow{color:var(--blue-light)}
+.strip strong,.about-stat strong,.why-stats strong{color:var(--blue-light)}
+.footer-col h4{color:var(--blue-light)}
+.info-icon{color:var(--blue-light)}
+.nav-links a:hover,.footer-col a:hover{color:var(--blue-light)}
+
+/* Lumière : halo bleu qui se déplace lentement dans le bandeau du haut */
+.hero::before{inset:-20%;background:radial-gradient(ellipse 55% 50% at 80% 35%,rgba(45,93,140,.38),transparent 70%),radial-gradient(ellipse 40% 40% at 15% 85%,rgba(200,169,110,.10),transparent 70%);animation:tie-glow 14s ease-in-out infinite alternate}
+@keyframes tie-glow{0%{transform:translate(0,0)}50%{transform:translate(-6%,4%)}100%{transform:translate(-12%,-3%)}}
+/* Reflet doré qui traverse les boutons « Demander un devis » toutes les 6 secondes */
+.btn-primary,.nav-cta{position:relative;overflow:hidden}
+.btn-primary::after,.nav-cta::after{content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:tie-shine 6s ease-in-out infinite;pointer-events:none}
+@keyframes tie-shine{0%,70%{left:-60%}100%{left:130%}}
+/* Reflet lent sur la bande des chiffres */
+.strip{position:relative;overflow:hidden}
+.strip::before{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(141,184,227,.10) 50%,transparent 70%);background-size:250% 100%;animation:tie-sweep 10s linear infinite;pointer-events:none}
+@keyframes tie-sweep{0%{background-position:150% 0}100%{background-position:-100% 0}}
+/* Les cartes de services se soulèvent au survol */
+.service-card{transition:transform .25s,box-shadow .25s}
+.service-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(13,27,42,.10)}
+@media (prefers-reduced-motion:reduce){.hero::before,.btn-primary::after,.nav-cta::after,.strip::before{animation:none}.btn-primary::after,.nav-cta::after{display:none}.service-card:hover{transform:none}}
