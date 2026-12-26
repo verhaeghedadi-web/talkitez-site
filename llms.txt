@@ -21,7 +21,7 @@
 - [Accounts auditor for co-ownerships (EN)](https://talkitez.com/en/statutory-auditor-co-ownership-belgium/)
 - [Commissaire aux comptes en Wallonie](https://talkitez.com/commissaire-aux-comptes-copropriete-wallonie/) : Liège, Namur, Charleroi, Mons, Brabant wallon.
 - [Commissaris van de rekeningen in Vlaanderen (NL)](https://talkitez.com/nl/commissaris-van-de-rekeningen-vme-vlaanderen/) : Antwerpen, Gent, Leuven, Brugge, de kust, de Vlaamse Rand.
-- [Comptabilité de syndic et de copropriété](https://talkitez.com/comptabilite-syndic-bruxelles/) : charges communes, décomptes, budgets, fonds de réserve. En néerlandais : [Syndicusboekhouding](https://talkitez.com/nl/syndicusboekhouding/).
+- [Classement des pièces comptables pour syndics](https://talkitez.com/comptabilite-syndic-bruxelles/) : factures, extraits bancaires et pièces justificatives classés par exercice, liste des pièces manquantes. Talk IT EZ ne tient pas la comptabilité. En néerlandais : [Boekhoudstukken voor syndici](https://talkitez.com/nl/syndicusboekhouding/).
 - [Soutien administratif](https://talkitez.com/soutien-administratif/) : convocations et PV d'AG, courriers, devis, encodage, inventaires, back-office, pour syndics, agences immobilières, indépendants et PME. En néerlandais : [Administratieve ondersteuning](https://talkitez.com/nl/administratieve-ondersteuning/).
 - [Traduction FR/NL/EN pour copropriétés](https://talkitez.com/traduction-copropriete-fr-nl-en/) : PV d'AG, convocations, documents de syndic, et traduction simultanée pendant les assemblées générales. Depuis 2022. En néerlandais : [Vertalingen](https://talkitez.com/nl/vertaling-mede-eigendom-fr-nl-en/).
 
@@ -35,7 +35,7 @@ Le prix dépend du nombre de lots et du nombre d'exercices à contrôler. Il est
 
 ## Indépendance
 
-Talk IT EZ ne contrôle jamais les comptes d'une copropriété dont il tient lui-même la comptabilité.
+Talk IT EZ ne contrôle jamais les comptes d'une copropriété dont il a lui-même classé les pièces comptables.
 
 ## Ressources
 
