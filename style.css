@@ -154,7 +154,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:60px 8% 30px}
 .footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:3rem;padding-bottom:2rem;border-bottom:1px solid var(--border);margin-bottom:1.4rem}
 .footer-brand p{font-size:.85rem;margin:1rem 0;max-width:380px}
 .footer-bce{font-size:.78rem}
-.footer-col h4{color:var(--gold);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:1rem;font-weight:500}
+.footer-col h3{color:var(--gold);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:1rem;font-weight:500}
 .footer-col ul{list-style:none}
 .footer-col li{margin-bottom:.55rem;font-size:.86rem}
 .footer-col a{text-decoration:none}
@@ -318,7 +318,7 @@ h2 em,h1 em{color:var(--blue)}
 /* Bleu clair sur fond marine (l'or reste pour le logo, le titre et les boutons) */
 .eyebrow{color:var(--blue-light)}
 .strip strong,.about-stat strong,.why-stats strong{color:var(--blue-light)}
-.footer-col h4{color:var(--blue-light)}
+.footer-col h3{color:var(--blue-light)}
 .info-icon{color:var(--blue-light)}
 .nav-links a:hover,.footer-col a:hover{color:var(--blue-light)}
 
@@ -337,3 +337,29 @@ h2 em,h1 em{color:var(--blue)}
 .service-card{transition:transform .25s,box-shadow .25s}
 .service-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(13,27,42,.10)}
 @media (prefers-reduced-motion:reduce){.hero::before,.btn-primary::after,.nav-cta::after,.strip::before{animation:none}.btn-primary::after,.nav-cta::after{display:none}.service-card:hover{transform:none}}
+
+/* ===== Conformite et accessibilite (28 dec. 2026) ===== */
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:fixed;left:16px;top:12px;z-index:300;background:var(--gold);color:var(--navy);padding:12px 20px;border-radius:3px;font-weight:500}
+.skip-link:not(:focus){clip-path:inset(50%);width:1px;height:1px;padding:0;overflow:hidden}
+main:focus{outline:none}
+.footer-col h3{font-family:inherit}
+.footer-bottom{color:rgba(255,255,255,.72);font-size:.8rem}
+.footer-bottom .legal-links{position:static;height:auto;padding:0;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:.5rem 1.4rem;background:none;border:0;backdrop-filter:none}
+.legal-links a{padding:3px 0;text-decoration:underline;text-underline-offset:3px}
+.legal-links a:hover{color:var(--blue-light)}
+.breadcrumb{color:rgba(255,255,255,.72)}
+.breadcrumb a{color:rgba(255,255,255,.88);text-decoration:underline;text-underline-offset:3px}
+.info-row p,.strip span,.about-stat span{color:rgba(255,255,255,.72)}
+.form-legal a,.devis-set legend{color:var(--blue)}
+.form-group input,.form-group select,.form-group textarea{border-color:#858B93}
+.form-group input:focus-visible,.form-group select:focus-visible,.form-group textarea:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.form-note{font-size:.82rem;color:var(--grey);margin-bottom:1rem}
+.form-group.consent{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;margin:1rem 0 1.3rem}
+.form-group.consent input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--navy)}
+.form-group.consent label{flex:1;margin:0;font-size:.88rem;letter-spacing:0;text-transform:none;color:var(--ink);line-height:1.5}
+.form-group.consent a{color:var(--blue)}
+.form-group.consent .field-error{flex-basis:100%;margin-top:0}
+.disclosure{font-size:.84rem;font-style:italic;margin-top:.5rem}
+.content .btn-primary{color:var(--navy)}
+@media (max-width:600px){.footer-bottom{padding-bottom:60px}}

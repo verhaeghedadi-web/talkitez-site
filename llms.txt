@@ -1,11 +1,11 @@
 # Talk IT EZ
 
-> Talk IT EZ est un cabinet de services professionnels établi à Jette (Bruxelles) et actif dans toute la Belgique. Il travaille pour les copropriétés (ACP/VME), les syndics, les agences immobilières, les indépendants et les PME, en français, en néerlandais et en anglais.
+> Talk IT EZ est une entreprise indépendante de services professionnels établie à Jette (Bruxelles) et active dans toute la Belgique. Elle travaille pour les copropriétés (ACP/VME), les syndics, les agences immobilières, les indépendants et les PME, en français, en néerlandais et en anglais.
 
 ## L'entreprise
 
 - Nom : Talk IT EZ
-- Gérant : Dadi Verhaeghe
+- Exploitant : Dadi Verhaeghe, entrepreneur indépendant (personne physique)
 - Numéro d'entreprise (BCE) : 0786.704.840
 - Adresse : Pannenhuisstraat 75, 1090 Jette, Bruxelles, Belgique
 - Téléphone et WhatsApp : +32 484 51 87 55
@@ -18,7 +18,7 @@
 
 - [Commissaire aux comptes pour copropriétés ACP/VME](https://talkitez.com/commissaire-aux-comptes-copropriete-bruxelles/) : contrôle externe des comptes avant l'assemblée générale, rapport motivé en FR, NL ou EN. Missions de commissaire depuis 2024.
 - [Commissaris van de rekeningen voor VME's (NL)](https://talkitez.com/nl/commissaris-van-de-rekeningen-vme-brussel/)
-- [Accounts auditor for co-ownerships (EN)](https://talkitez.com/en/statutory-auditor-co-ownership-belgium/)
+- [Accounts auditor for co-ownerships (EN)](https://talkitez.com/en/accounts-auditor-co-ownership-belgium/)
 - [Commissaire aux comptes en Wallonie](https://talkitez.com/commissaire-aux-comptes-copropriete-wallonie/) : Liège, Namur, Charleroi, Mons, Brabant wallon.
 - [Commissaris van de rekeningen in Vlaanderen (NL)](https://talkitez.com/nl/commissaris-van-de-rekeningen-vme-vlaanderen/) : Antwerpen, Gent, Leuven, Brugge, de kust, de Vlaamse Rand.
 - [Classement des pièces comptables pour syndics](https://talkitez.com/comptabilite-syndic-bruxelles/) : factures, extraits bancaires et pièces justificatives classés par exercice, liste des pièces manquantes. Talk IT EZ ne tient pas la comptabilité. En néerlandais : [Boekhoudstukken voor syndici](https://talkitez.com/nl/syndicusboekhouding/).
@@ -42,7 +42,7 @@ Talk IT EZ ne contrôle jamais les comptes d'une copropriété dont il a lui-mê
 - [Demander un devis](https://talkitez.com/demande-de-devis/) (NL : [Offerte aanvragen](https://talkitez.com/nl/offerte-aanvragen/)) : formulaire détaillé avec pièces jointes.
 - [Ressources et modèles](https://talkitez.com/ressources/) : exemple de rapport de commissaire (fictif), liste des pièces à fournir, modèle de point à l'ordre du jour pour désigner un commissaire externe. NL : [Hulpmiddelen](https://talkitez.com/nl/hulpmiddelen/).
 - [Guide : changement de syndic](https://talkitez.com/guides/changement-de-syndic/) et [guide : commissaire interne ou externe](https://talkitez.com/guides/commissaire-interne-ou-externe/).
-- [Confidentialité et mentions légales](https://talkitez.com/confidentialite/)
+- [Confidentialité et mentions légales](https://talkitez.com/confidentialite/), [cookies](https://talkitez.com/cookies/), [conditions générales](https://talkitez.com/conditions-generales/), [annulation et remboursement](https://talkitez.com/annulation-remboursement/)
 
 ## Pages utiles
 
